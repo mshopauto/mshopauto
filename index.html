@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mShop Auto Repair — Kirkland, WA | CarFax 2025 Top-Rated</title>
+  <meta name="description" content="mShop is a CarFax 2025 Top-Rated Service Center in Kirkland, WA. Expert wheel alignment, brakes, tires, suspension, and TPMS. Call (425) 285-9217." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ─────────────────────────────────────────
+       RESET & ROOT
+    ───────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange:     #E8803A;
+      --orange-lt:  #F0935A;
+      --orange-dk:  #C96A28;
+      --bg:         #0F0F0F;
+      --bg2:        #161616;
+      --bg3:        #1E1E1E;
+      --bg4:        #242424;
+      --border:     #2C2C2C;
+      --border-lt:  #3A3A3A;
+      --gray:       #999;
+      --gray-lt:    #C8C8C8;
+      --white:      #FFFFFF;
+      --font-h:     'Oswald', sans-serif;
+      --font-b:     'Lato', sans-serif;
+      --transition: 0.3s ease;
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: var(--font-b);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a   { text-decoration: none; color: inherit; }
+
+    ::-webkit-scrollbar              { width: 5px; }
+    ::-webkit-scrollbar-track        { background: var(--bg); }
+    ::-webkit-scrollbar-thumb        { background: var(--orange); border-radius: 3px; }
+
+    /* ─────────────────────────────────────────
+       UTILITIES
+    ───────────────────────────────────────── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 5%; }
+
+    .section-eyebrow {
+      font-family: var(--font-h);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.75rem;
+    }
+    .section-eyebrow::before {
+      content: '';
+      width: 24px; height: 2px;
+      background: var(--orange);
+      flex-shrink: 0;
+    }
+
+    .section-heading {
+      font-family: var(--font-h);
+      font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+    }
+
+    .section-sub {
+      color: var(--gray);
+      font-size: 1rem;
+      font-weight: 300;
+      max-width: 500px;
+      line-height: 1.75;
+      margin-top: 1rem;
+    }
+
+    /* ─────────────────────────────────────────
+       SCROLL REVEAL
+    ───────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .reveal-left  { opacity: 0; transform: translateX(-30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-right { opacity: 0; transform: translateX(30px);  transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-left.in, .reveal-right.in { opacity: 1; transform: translateX(0); }
+
+    /* ─────────────────────────────────────────
+       NAV
+    ───────────────────────────────────────── */
+    #nav {
+      position: fixed;
+      inset-block-start: 0; left: 0; right: 0;
+      z-index: 200;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+    #nav.solid {
+      background: rgba(15,15,15,0.97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 var(--border);
+    }
+    #nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .nav-logo img {
+      height: 46px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: var(--font-h);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray-lt);
+      position: relative;
+      transition: color var(--transition);
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      height: 2px; width: 0;
+      background: var(--orange);
+      transition: width 0.25s;
+    }
+    .nav-links a:hover         { color: var(--white); }
+    .nav-links a:hover::after  { width: 100%; }
+
+    .nav-cta {
+      background: var(--orange);
+      color: var(--white) !important;
+      font-family: var(--font-h);
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.6rem 1.4rem;
+      clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+      transition: background var(--transition), transform var(--transition);
+    }
+    .nav-cta:hover { background: var(--orange-dk) !important; transform: translateY(-1px); }
+    .nav-cta::after { display: none !important; }
+
+    /* hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 2px;
+      background: var(--white);
+      transition: all 0.3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: rgba(15,15,15,0.98);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 5% 2rem;
+      z-index: 199;
+      flex-direction: column;
+      gap: 0;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-family: var(--font-h);
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gray-lt);
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+      transition: color var(--transition), padding-left var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--orange); padding-left: 0.5rem; }
+    .mobile-nav a:last-child { border-bottom: none; color: var(--orange); }
+
+    /* ─────────────────────────────────────────
+       HERO
+    ───────────────────────────────────────── */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    /* animated speed-lines */
+    .speed-lines {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .speed-lines::before,
+    .speed-lines::after {
+      content: '';
+      position: absolute;
+      inset: -50%;
+      background: repeating-linear-gradient(
+        105deg,
+        transparent 0,
+        transparent 60px,
+        rgba(232,128,58,0.025) 60px,
+        rgba(232,128,58,0.025) 61px
+      );
+      animation: speedSlide 18s linear infinite;
+    }
+    .speed-lines::after {
+      background: repeating-linear-gradient(
+        105deg,
+        transparent 0,
+        transparent 100px,
+        rgba(255,255,255,0.012) 100px,
+        rgba(255,255,255,0.012) 101px
+      );
+      animation-duration: 28s;
+      animation-direction: reverse;
+    }
+    @keyframes speedSlide {
+      from { transform: translateX(0); }
+      to   { transform: translateX(120px); }
+    }
+
+    /* subtle vignette */
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, transparent 40%, rgba(15,15,15,0.85) 100%);
+      pointer-events: none;
+    }
+
+    /* grain overlay */
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    /* diagonal orange glow */
+    .hero-glow {
+      position: absolute;
+      top: 10%;
+      right: -5%;
+      width: 50vw;
+      height: 80vh;
+      background: radial-gradient(ellipse, rgba(232,128,58,0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 72px 5% 0;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 4rem;
+      min-height: 100vh;
+    }
+
+    .hero-left { animation: heroIn 1s cubic-bezier(0.16,1,0.3,1) both; }
+    @keyframes heroIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-logo {
+      width: min(300px, 80%);
+      margin-bottom: 2rem;
+      filter: drop-shadow(0 0 40px rgba(232,128,58,0.3));
+    }
+
+    .hero-tagline {
+      font-family: var(--font-h);
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 400;
+      color: var(--gray-lt);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.5;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-headline {
+      font-family: var(--font-h);
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-headline .hl { color: var(--orange); }
+
+    .hero-desc {
+      font-family: var(--font-b);
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: var(--gray);
+      max-width: 420px;
+      margin-bottom: 2.5rem;
+      line-height: 1.8;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-orange {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--orange);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+    .btn-orange:hover {
+      background: var(--orange-lt);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(232,128,58,0.35);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid var(--border-lt);
+      color: var(--gray-lt);
+      font-family: var(--font-h);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.8rem;
+      transition: border-color var(--transition), color var(--transition), transform var(--transition);
+    }
+    .btn-ghost:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-2px); }
+
+    /* hero right — carfax float */
+    .hero-right {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: heroIn 1s cubic-bezier(0.16,1,0.3,1) 0.2s both;
+    }
+    .hero-carfax-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .hero-carfax-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -30px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232,128,58,0.15) 0%, transparent 70%);
+      animation: cfxGlow 3s ease-in-out infinite;
+    }
+    @keyframes cfxGlow {
+      0%, 100% { transform: scale(1);   opacity: 1; }
+      50%       { transform: scale(1.08); opacity: 0.7; }
+    }
+    .hero-carfax-badge {
+      width: min(260px, 70vw);
+      filter: drop-shadow(0 12px 40px rgba(232,128,58,0.25));
+      animation: cfxFloat 5s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+    @keyframes cfxFloat {
+      0%, 100% { transform: translateY(0px); }
+      50%       { transform: translateY(-14px); }
+    }
+
+    /* scroll hint */
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-h);
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--border-lt);
+      animation: scrollBounce 2.5s ease-in-out infinite;
+      z-index: 2;
+    }
+    @keyframes scrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(5px); }
+    }
+
+    /* ─────────────────────────────────────────
+       TRUST BAR
+    ───────────────────────────────────────── */
+    #trust-bar {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 5%;
+    }
+    .trust-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .trust-carfax {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .trust-carfax img {
+      height: 48px;
+      width: auto;
+    }
+    .trust-carfax-text strong {
+      display: block;
+      font-family: var(--font-h);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+    .trust-carfax-text span {
+      font-size: 0.8rem;
+      color: var(--orange);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .trust-stats {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .trust-stat {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-h);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gray-lt);
+    }
+    .trust-stat svg { color: var(--orange); flex-shrink: 0; }
+
+    /* ─────────────────────────────────────────
+       SERVICES
+    ───────────────────────────────────────── */
+    #services {
+      padding: 7rem 5%;
+      background: var(--bg);
+    }
+    #services .container { max-width: 1200px; margin: 0 auto; padding: 0; }
+
+    .services-header { margin-bottom: 3.5rem; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: var(--border);
+    }
+
+    .svc-card {
+      background: var(--bg2);
+      padding: 2.8rem 2.2rem 2.5rem;
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+      transition: background var(--transition);
+    }
+    /* orange bottom line slides in */
+    .svc-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      height: 3px; width: 0;
+      background: linear-gradient(90deg, var(--orange), var(--orange-lt));
+      transition: width 0.45s cubic-bezier(0.4,0,0.2,1);
+    }
+    .svc-card:hover { background: var(--bg3); }
+    .svc-card:hover::after { width: 100%; }
+
+    /* top-right corner notch */
+    .svc-card::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      border-top: 20px solid var(--border);
+      border-left: 20px solid transparent;
+    }
+
+    .svc-num {
+      font-family: var(--font-h);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--border-lt);
+      margin-bottom: 1.4rem;
+    }
+
+    .svc-icon {
+      width: 44px; height: 44px;
+      color: var(--orange);
+      margin-bottom: 1.2rem;
+      transition: transform 0.3s;
+    }
+    .svc-card:hover .svc-icon { transform: scale(1.12) rotate(-3deg); }
+
+    .svc-name {
+      font-family: var(--font-h);
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.65rem;
+      color: var(--white);
+    }
+
+    .svc-desc {
+      font-size: 0.88rem;
+      font-weight: 300;
+      color: var(--gray);
+      line-height: 1.7;
+    }
+
+    /* ─────────────────────────────────────────
+       ABOUT / HOURS
+    ───────────────────────────────────────── */
+    #about {
+      padding: 7rem 5%;
+      background: var(--bg2);
+    }
+    #about .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-text .section-heading { margin-bottom: 1.6rem; }
+
+    .about-body {
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--gray-lt);
+      line-height: 1.85;
+      margin-bottom: 2.5rem;
+    }
+
+    .about-feature {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1.4rem;
+    }
+    .af-icon {
+      width: 38px; height: 38px;
+      flex-shrink: 0;
+      background: rgba(232,128,58,0.1);
+      border: 1px solid rgba(232,128,58,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+      margin-top: 2px;
+      transition: background var(--transition);
+    }
+    .about-feature:hover .af-icon { background: rgba(232,128,58,0.18); }
+    .af-text strong {
+      display: block;
+      font-family: var(--font-h);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+    }
+    .af-text span { font-size: 0.88rem; font-weight: 300; color: var(--gray); }
+
+    /* hours panel */
+    .hours-panel {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--orange);
+      padding: 2.5rem 2.5rem 2rem;
+    }
+
+    .hp-title {
+      font-family: var(--font-h);
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: var(--white);
+    }
+    .hp-title svg { color: var(--orange); }
+
+    .hp-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    .hp-row:last-of-type { border-bottom: none; }
+    .hp-day  { font-weight: 700; color: var(--gray-lt); }
+    .hp-time { font-family: var(--font-h); font-size: 1rem; font-weight: 500; letter-spacing: 0.04em; color: var(--gray); }
+    .hp-closed { font-family: var(--font-h); font-weight: 700; color: var(--orange); letter-spacing: 0.08em; }
+
+    .hp-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1.6rem;
+      font-family: var(--font-h);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--orange);
+      background: rgba(232,128,58,0.08);
+      border: 1px solid rgba(232,128,58,0.25);
+      padding: 0.5rem 1rem;
+    }
+    .pulse-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    /* ─────────────────────────────────────────
+       CARFAX AWARD SECTION
+    ───────────────────────────────────────── */
+    #award {
+      padding: 6rem 5%;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* glow sweep behind */
+    #award::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 700px; height: 400px;
+      background: radial-gradient(ellipse, rgba(232,128,58,0.07) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    /* diagonal stripe accent */
+    #award::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        110deg,
+        transparent 0, transparent 80px,
+        rgba(232,128,58,0.018) 80px, rgba(232,128,58,0.018) 81px
+      );
+      pointer-events: none;
+    }
+
+    .award-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 5rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .award-badge-wrap {
+      position: relative;
+    }
+    .award-badge-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -40px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232,128,58,0.12) 0%, transparent 65%);
+    }
+    .award-badge {
+      width: 220px;
+      height: auto;
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 16px 48px rgba(232,128,58,0.3));
+      transition: transform 0.4s;
+    }
+    .award-badge:hover { transform: scale(1.04) rotate(1deg); }
+
+    .award-text .section-eyebrow { margin-bottom: 1rem; }
+
+    .award-headline {
+      font-family: var(--font-h);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+    }
+    .award-headline span { color: var(--orange); }
+
+    .award-desc {
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--gray);
+      line-height: 1.8;
+      max-width: 480px;
+      margin-bottom: 2rem;
+    }
+
+    .stars {
+      display: flex;
+      gap: 0.3rem;
+      margin-bottom: 1.5rem;
+    }
+    .stars svg { color: #F5C518; }
+
+    .award-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(232,128,58,0.12);
+      border: 1px solid rgba(232,128,58,0.3);
+      padding: 0.6rem 1.2rem;
+      font-family: var(--font-h);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    /* ─────────────────────────────────────────
+       CONTACT
+    ───────────────────────────────────────── */
+    #contact {
+      padding: 7rem 5%;
+      background: var(--bg2);
+    }
+    #contact .container { max-width: 1200px; margin: 0 auto; padding: 0; }
+
+    .contact-header { margin-bottom: 3.5rem; }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .contact-item:last-child { border-bottom: none; }
+
+    .ci-icon {
+      width: 46px; height: 46px;
+      flex-shrink: 0;
+      background: rgba(232,128,58,0.08);
+      border: 1px solid rgba(232,128,58,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+    }
+
+    .ci-label {
+      font-family: var(--font-h);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.3rem;
+    }
+
+    .ci-value {
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: var(--white);
+      line-height: 1.6;
+      display: block;
+    }
+    a.ci-value:hover { color: var(--orange); }
+
+    /* map */
+    .map-frame {
+      position: relative;
+      aspect-ratio: 16/11;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .map-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      border: none;
+      filter: grayscale(0.5) contrast(0.9);
+    }
+    .map-label {
+      position: absolute;
+      top: 1rem; left: 1rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--orange);
+      padding: 0.5rem 0.9rem;
+      font-family: var(--font-h);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gray-lt);
+      z-index: 1;
+    }
+
+    /* ─────────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────────── */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 5%;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-logo img {
+      height: 38px;
+      width: auto;
+      opacity: 0.85;
+      transition: opacity var(--transition);
+    }
+    .footer-logo:hover img { opacity: 1; }
+
+    .footer-copy {
+      font-size: 0.82rem;
+      color: var(--border-lt);
+      text-align: center;
+    }
+
+    .footer-fb {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      font-family: var(--font-h);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray-lt);
+      transition: border-color var(--transition), color var(--transition), transform var(--transition);
+    }
+    .footer-fb:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-1px); }
+
+    /* ─────────────────────────────────────────
+       RESPONSIVE
+    ───────────────────────────────────────── */
+    @media (max-width: 960px) {
+      .hero-content { grid-template-columns: 1fr; min-height: auto; padding-top: 130px; padding-bottom: 60px; }
+      .hero-right { display: none; }
+      #about .container { grid-template-columns: 1fr; gap: 3rem; }
+      .award-inner { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
+      .award-badge-wrap { display: flex; justify-content: center; }
+      .stars { justify-content: center; }
+      .award-pill { margin: 0 auto; }
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .services-grid { grid-template-columns: 1fr; gap: 1px; }
+      .trust-stats { gap: 1rem; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (min-width: 701px) and (max-width: 900px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav id="nav">
+  <div class="container">
+    <a href="#hero" class="nav-logo">
+      <img src="logo.jpg" alt="mShop Auto Repair" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#award">Awards</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:4252859217" class="nav-cta">Call Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#services"  class="mn-link">Services</a>
+  <a href="#about"     class="mn-link">About</a>
+  <a href="#award"     class="mn-link">Awards</a>
+  <a href="#contact"   class="mn-link">Contact</a>
+  <a href="tel:4252859217">(425) 285-9217</a>
+</div>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="speed-lines"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="hero-left">
+      <img src="logo.jpg" alt="mShop" class="hero-logo" />
+      <p class="hero-tagline">Kirkland, WA · Auto Repair Specialists</p>
+      <h1 class="hero-headline">
+        Precision<br>
+        <span class="hl">Service.</span><br>
+        Every Time.
+      </h1>
+      <p class="hero-desc">Your trusted neighborhood auto shop — expert alignment, tires, brakes, and more. Honest work, fair prices, done right.</p>
+      <div class="hero-btns">
+        <a href="tel:4252859217" class="btn-orange">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.36 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.69 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.329 1.85.563 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+          (425) 285-9217
+        </a>
+        <a href="#services" class="btn-ghost">
+          Our Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-carfax-wrap">
+        <img src="carfax-badge.png" alt="CarFax 2025 Top-Rated Service Center" class="hero-carfax-badge" />
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+    Scroll
+  </div>
+</section>
+
+<!-- ══════════════ TRUST BAR ══════════════ -->
+<div id="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-carfax">
+      <img src="carfax-badge.png" alt="CarFax 2025 Top-Rated" />
+      <div class="trust-carfax-text">
+        <strong>CarFax Top-Rated Service Center</strong>
+        <span>★★★★★ &nbsp;2025 Award Winner</span>
+      </div>
+    </div>
+    <div class="trust-stats">
+      <div class="trust-stat">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Mon–Fri · 8AM–5PM
+      </div>
+      <div class="trust-stat">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.36 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.69 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.329 1.85.563 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+        (425) 285-9217
+      </div>
+      <div class="trust-stat">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Kirkland, WA
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ SERVICES ══════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="section-eyebrow">What We Do</div>
+      <h2 class="section-heading">Our Services</h2>
+      <p class="section-sub">Professional auto repair and maintenance — we handle everything your vehicle needs to stay safe and road-ready.</p>
+    </div>
+
+    <div class="services-grid reveal" style="transition-delay:0.1s">
+
+      <!-- 01 Wheel Alignment -->
+      <div class="svc-card">
+        <div class="svc-num">01</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="18"/>
+          <circle cx="24" cy="24" r="6"/>
+          <line x1="24" y1="6" x2="24" y2="18"/>
+          <line x1="24" y1="30" x2="24" y2="42"/>
+          <line x1="6"  y1="24" x2="18" y2="24"/>
+          <line x1="30" y1="24" x2="42" y2="24"/>
+          <line x1="10.5" y1="10.5" x2="15.8" y2="15.8"/>
+          <line x1="32.2" y1="32.2" x2="37.5" y2="37.5"/>
+          <line x1="37.5" y1="10.5" x2="32.2" y2="15.8"/>
+          <line x1="15.8" y1="32.2" x2="10.5" y2="37.5"/>
+        </svg>
+        <div class="svc-name">Wheel Alignment</div>
+        <div class="svc-desc">Computerized precision alignment to extend tire life, improve fuel efficiency, and keep your vehicle tracking straight.</div>
+      </div>
+
+      <!-- 02 Suspension & Steering -->
+      <div class="svc-card">
+        <div class="svc-num">02</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 36 C12 28 18 20 24 24 C30 28 34 16 40 12"/>
+          <circle cx="24" cy="24" r="3"/>
+          <line x1="8"  y1="40" x2="40" y2="40"/>
+          <line x1="24" y1="27" x2="24" y2="40"/>
+          <circle cx="8"  cy="36" r="2.5"/>
+          <circle cx="40" cy="12" r="2.5"/>
+        </svg>
+        <div class="svc-name">Suspension &amp; Steering</div>
+        <div class="svc-desc">Full diagnosis and repair of shocks, struts, control arms, and steering components for a smooth, controlled ride.</div>
+      </div>
+
+      <!-- 03 Tire Services -->
+      <div class="svc-card">
+        <div class="svc-num">03</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="19"/>
+          <circle cx="24" cy="24" r="11"/>
+          <circle cx="24" cy="24" r="4"/>
+          <line x1="24" y1="5"  x2="24" y2="13"/>
+          <line x1="24" y1="35" x2="24" y2="43"/>
+          <line x1="5"  y1="24" x2="13" y2="24"/>
+          <line x1="35" y1="24" x2="43" y2="24"/>
+        </svg>
+        <div class="svc-name">Tire Services</div>
+        <div class="svc-desc">Sales, installation, rotation, and balancing — quality tires to fit any budget, backed by our Road Hazard Warranty.</div>
+      </div>
+
+      <!-- 04 Brake Service -->
+      <div class="svc-card">
+        <div class="svc-num">04</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="18"/>
+          <circle cx="24" cy="24" r="6"/>
+          <path d="M24 6 A18 18 0 0 1 42 24" stroke-width="4"/>
+          <line x1="36" y1="11" x2="30" y2="17"/>
+          <line x1="40" y1="20" x2="33" y2="22"/>
+        </svg>
+        <div class="svc-name">Brake Service</div>
+        <div class="svc-desc">Complete brake system service — pads, rotors, calipers, and fluid flush — to keep you stopping safely every time.</div>
+      </div>
+
+      <!-- 05 TPMS -->
+      <div class="svc-card">
+        <div class="svc-num">05</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8" y="18" width="32" height="20" rx="3"/>
+          <path d="M16 18 L16 13 Q16 7 24 7 Q32 7 32 13 L32 18"/>
+          <circle cx="24" cy="28" r="4.5"/>
+          <line x1="24" y1="32.5" x2="24" y2="36"/>
+        </svg>
+        <div class="svc-name">TPMS</div>
+        <div class="svc-desc">Tire Pressure Monitoring System diagnosis, sensor replacement, and system reset — keep your warning light off and pressures right.</div>
+      </div>
+
+      <!-- 06 Road Hazard Warranty -->
+      <div class="svc-card">
+        <div class="svc-num">06</div>
+        <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 4 L43 14 L43 29 Q43 39 24 45 Q5 39 5 29 L5 14 Z"/>
+          <polyline points="16 24 22 30 34 18"/>
+        </svg>
+        <div class="svc-name">Road Hazard Warranty</div>
+        <div class="svc-desc">Tire purchases come with our Road Hazard Warranty — protection against unexpected flats, punctures, and road damage.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT / HOURS ══════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-text reveal-left">
+      <div class="section-eyebrow">Who We Are</div>
+      <h2 class="section-heading">Built on Trust<br>&amp; Precision</h2>
+      <p class="about-body">
+        At mShop in Kirkland, WA, we believe auto repair is about more than just fixing cars — it's about taking care of people. We treat every vehicle like our own, delivering transparent service and quality work you can rely on.
+      </p>
+
+      <div class="about-feature">
+        <div class="af-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="af-text">
+          <strong>Transparent Estimates</strong>
+          <span>We explain every repair before we start — no surprises on your bill.</span>
+        </div>
+      </div>
+
+      <div class="about-feature">
+        <div class="af-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="af-text">
+          <strong>Expert Technicians</strong>
+          <span>Skilled in the latest alignment, suspension, and brake technology.</span>
+        </div>
+      </div>
+
+      <div class="about-feature">
+        <div class="af-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="af-text">
+          <strong>Local &amp; Trusted</strong>
+          <span>Proudly serving Kirkland — not a chain, not a franchise. Just your local shop.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hours-panel reveal-right" style="transition-delay:0.15s">
+      <div class="hp-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Business Hours
+      </div>
+      <div class="hp-row"><span class="hp-day">Monday</span>    <span class="hp-time">8:00 AM – 5:00 PM</span></div>
+      <div class="hp-row"><span class="hp-day">Tuesday</span>   <span class="hp-time">8:00 AM – 5:00 PM</span></div>
+      <div class="hp-row"><span class="hp-day">Wednesday</span> <span class="hp-time">8:00 AM – 5:00 PM</span></div>
+      <div class="hp-row"><span class="hp-day">Thursday</span>  <span class="hp-time">8:00 AM – 5:00 PM</span></div>
+      <div class="hp-row"><span class="hp-day">Friday</span>    <span class="hp-time">8:00 AM – 5:00 PM</span></div>
+      <div class="hp-row"><span class="hp-day">Saturday</span>  <span class="hp-closed">Closed</span></div>
+      <div class="hp-row"><span class="hp-day">Sunday</span>    <span class="hp-closed">Closed</span></div>
+      <div class="hp-status"><div class="pulse-dot"></div>Open Mon – Fri</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CARFAX AWARD ══════════════ -->
+<section id="award">
+  <div class="award-inner">
+    <div class="award-badge-wrap reveal-left">
+      <img src="carfax-badge.png" alt="CarFax 2025 Top-Rated Service Center" class="award-badge" />
+    </div>
+
+    <div class="award-text reveal-right" style="transition-delay:0.15s">
+      <div class="section-eyebrow">Recognition</div>
+      <h2 class="award-headline">
+        CarFax 2025<br>
+        <span>Top-Rated</span><br>
+        Service Center
+      </h2>
+      <div class="stars">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="award-desc">
+        We're proud to be recognized by CarFax as a 2025 Top-Rated Service Center — an honor earned through consistent 5-star service and the trust of our customers. When you bring your vehicle to mShop, you're in proven, award-winning hands.
+      </p>
+      <div class="award-pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Verified by CarFax · 2025
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-header reveal">
+      <div class="section-eyebrow">Find Us</div>
+      <h2 class="section-heading">Get in Touch</h2>
+      <p class="section-sub">Come see us in Kirkland — we're easy to find and always ready to help.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="reveal-left" style="transition-delay:0.05s">
+
+        <div class="contact-item">
+          <div class="ci-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.36 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.69 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.329 1.85.563 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="ci-label">Phone</div>
+            <a href="tel:4252859217" class="ci-value">(425) 285-9217</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="ci-label">Address</div>
+            <a href="https://maps.google.com/?q=13209+NE+126th+Pl+B270,+Kirkland,+WA+98034" target="_blank" rel="noopener" class="ci-value">
+              13209 NE 126th Pl B270<br>Kirkland, WA 98034
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="ci-label">Hours</div>
+            <span class="ci-value" style="font-size:0.97rem">
+              Mon – Fri: 8:00 AM – 5:00 PM<br>
+              <span style="color:var(--gray);font-size:0.85rem">Closed Saturday &amp; Sunday</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </div>
+          <div>
+            <div class="ci-label">Facebook</div>
+            <a href="https://www.facebook.com/mShopKirkland" target="_blank" rel="noopener" class="ci-value" style="font-size:0.97rem">facebook.com/mShopKirkland</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="map-frame reveal-right" style="transition-delay:0.15s">
+        <div class="map-label">mShop · Kirkland, WA</div>
+        <iframe
+          title="mShop Location"
+          src="https://maps.google.com/maps?q=13209+NE+126th+Pl+B270,+Kirkland,+WA+98034&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="footer-inner">
+    <a href="#hero" class="footer-logo">
+      <img src="logo.jpg" alt="mShop" />
+    </a>
+    <p class="footer-copy">© 2025 mShop Auto Repair · Kirkland, WA · All rights reserved.</p>
+    <a href="https://www.facebook.com/mShopKirkland" target="_blank" rel="noopener" class="footer-fb">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      Follow on Facebook
+    </a>
+  </div>
+</footer>
+
+<script>
+  // Nav solid on scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('solid', window.scrollY > 50);
+  }, { passive: true });
+
+  // Hamburger
+  const hb  = document.getElementById('hamburger');
+  const mob = document.getElementById('mobileNav');
+  hb.addEventListener('click', () => {
+    hb.classList.toggle('open');
+    mob.classList.toggle('open');
+  });
+  document.querySelectorAll('.mn-link').forEach(l =>
+    l.addEventListener('click', () => { hb.classList.remove('open'); mob.classList.remove('open'); })
+  );
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
